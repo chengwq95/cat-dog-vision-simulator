@@ -98,8 +98,13 @@ def run(url):
                 face.morphTargetDictionary.smile !== undefined && ['L', 'R'].every(side =>
                     ['hand', 'eye'].every(part => rig.g.getObjectByName(id + '_' + part + side)?.isBone));
         })""")
-        assert page.evaluate("""['woman_long_hair', 'woman_floral_dress'].every(name =>
+        assert page.evaluate("""['woman_face_framing_locks', 'woman_floral_dress'].every(name =>
             __cat.residents.woman.rig.g.getObjectByName(name)?.isSkinnedMesh)""")
+        assert page.evaluate("""Object.entries(__cat.residents).every(([id, {rig}]) => {
+            const hair = id === 'woman' ? 'long_hair' : 'parted_hair';
+            return [hair, 'lashes', 'neck_binding'].every(part =>
+                rig.g.getObjectByName(id + '_' + part)?.isSkinnedMesh);
+        })""")
         assert page.locator("#game-title").inner_text() == page.title()
         assert page.locator("#modal .pick button").count() == 4
         page.locator("#go").tap()
