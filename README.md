@@ -32,14 +32,7 @@ A depth-aware WebGL shader combines colour remapping, distance-based blur, wide-
 
 ## Models and animation
 
-The rebuilt tabby and Shiba Inu are shown below from matching camera angles. The human characters have distinct everyday outfits, and their greeting uses eye contact and gestures that fit what each person is doing. The reader keeps her book in hand, while the cook puts down his utensil before waving. [See the owner models](docs/household-characters.jpg) · [Watch the greeting comparison](docs/household-greeting.webp).
-
-![Before-and-after views of the tabby and Shiba Inu models](docs/pet-models.jpg)
-
-| Interior details | Street and porch |
-| --- | --- |
-| [Dining set, kitchen sink, and bed](docs/interiors.jpg) · [Dining layout](docs/dining-layout.jpg) · [Furnishings](docs/family-home.jpg) | [Terrace houses, trees, and pavement](docs/street-models.jpg) · [Motorcycle and daily-life details](docs/daily-life.jpg) |
-| [Shrine, plants, vacuum, and yarn](docs/house-details.jpg) · [Household tools](docs/household-tools.jpg) | [Mobile character picker](docs/mobile-role-picker.jpg) |
+The house features an orange-and-white tabby, a Shiba Inu, and two human characters with distinct everyday outfits. When the owners greet each other, they make eye contact before waving. The reader keeps her book in hand, while the cook sets down his utensil.
 
 ## Controls
 
