@@ -6,16 +6,18 @@ The MakeHuman CC0 system asset pack supplied the following meshes and texture ba
 
 | Part | Source assets |
 | --- | --- |
-| Skin | `young_asian_male`, `young_asian_female` |
-| Hair and brows | `short03`, `long01`, `eyebrow003`, `eyebrow010` |
+| Skin atlas base | `young_asian_male`, `young_asian_female` |
+| Eyelashes | `eyelashes01` |
 | Eyes | `high-poly`, `brown_eye.png` |
 | Clothing | `male_casualsuit03`, `female_elegantsuit01` |
 
-The two Japanese characters were fitted to the simulator's existing player controls. The male owner wears a plain indigo shirt and a cotton apron. The female owner's blue dress has a custom small-flower print across the sleeves, bodice and flared skirt. Her waist-length hair has a separate lock over one shoulder, and its ends follow the upper body when she bows. The woven apron, wire glasses, waist binding, buttons, earrings and slippers were made for the game.
+Both characters were sculpted from the base mesh. Two pairs of original AI-generated portraits of fictional Japanese adults supplied the facial colour, brow detail and hair references. The facial textures were fitted to the neutral mesh using corresponding landmarks, with the eyelids and eyeballs able to move independently. Both hairstyles were modelled for the game. The strand textures follow the curved scalp into his cropped nape and her waist-length layers. A separate group of locks rests over her shoulder.
+
+The male owner wears an indigo shirt, fine wire glasses and a cotton apron. The female owner's blue midi dress has a custom print of small flower sprigs across its sleeves, bodice and flared skirt. The bound necklines, woven apron, glasses, waist binding, buttons, earrings and slippers were made for the game.
 
 ## Editing the models
 
-`household-models.js` contains one self-contained glTF 2.0 binary with two skeletons, blink morphs and textures. Loading it as a script also supports opening the game from a local folder. To extract the GLB from the repository root, run the following in Node.js.
+`household-models.js` contains one self-contained glTF 2.0 binary with two 17-joint skeletons and their textures. Each owner has separate wrist and eye joints. The facial morphs combine MPFB's eyelid, mouth-corner, mouth-elevation and eye-slit targets into a blink and a smile. Loading the model as a script also supports opening the game from a local folder. To extract the GLB from the repository root, run the following in Node.js.
 
 ```js
 const fs = require('node:fs')

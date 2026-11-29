@@ -6,9 +6,11 @@ A static, single-page 3D toy for seeing the world the way a pet does. Explore a 
 
 ## Preview
 
-The playable owners have contemporary Japanese everyday styling. She wears a blue floral midi dress and has long, dark hair draped over one shoulder. He wears a plain indigo shirt, wire glasses and a cotton apron. The portraits below were taken in the living room from the same camera positions before and after the rebuild.
+The playable owners have contemporary Japanese everyday styling. She wears a blue midi dress printed with small flower sprigs, with long, parted hair over one shoulder. He has a swept fringe, fine wire glasses, an indigo shirt and a cotton apron. The comparison shows both models in the same living-room light, with profile and full-length views of the new characters.
 
-![The male and female owners before and after the rebuild, with the new models on the right](docs/household-characters.jpg)
+![Previous and current portraits of the two owners, followed by profiles and full-length views](docs/household-characters.jpg)
+
+When one owner greets the other, their eyes meet before they wave. The reader keeps her book in one hand and gives a small nod. The cook sets his utensil on the worktop before waving back. [Watch the new and old greetings from the same camera angle.](docs/household-greeting.webp)
 
 Choose from four characters on the start screen. On a phone, the complete game title stays visible above the choices and in the toolbar during play. [Compare the mobile screens.](docs/mobile-role-picker.jpg)
 
